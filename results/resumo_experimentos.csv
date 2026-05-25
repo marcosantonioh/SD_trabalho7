@@ -1,0 +1,11 @@
+Cenário,Endpoint,Total Requisições,Erros (%),Tempo Médio (ms),Tempo Máximo (ms),Vazão (req/s)
+Fase 1 (Baseline),GET /api/recurso-lento,71,0.0%,152315.06,221009.67,0.21
+Fase 1 (Baseline),GET /api/recurso-detalhe/{id},75,0.0%,21219.46,123176.68,0.22
+Fase 1 (Baseline),GET /api/status,55,0.0%,26285.38,120565.93,0.16
+Fase 1 (Baseline),POST /api/recurso,27,0.0%,18652.11,38964.67,0.08
+Fase 1 (Baseline),Geral (Aggregated),228,0.0%,62961.11,221009.67,0.68
+Fase 2 (Otimizado),GET /api/recurso-lento,3187,0.0%,100.27,921.79,17.55
+Fase 2 (Otimizado),GET /api/recurso-detalhe/{id},2369,0.0%,97.28,1118.38,13.04
+Fase 2 (Otimizado),GET /api/status,1531,0.0%,96.66,1132.42,8.43
+Fase 2 (Otimizado),POST /api/recurso,822,0.0%,103.40,705.93,4.53
+Fase 2 (Otimizado),Geral (Aggregated),7909,0.0%,99.00,1132.42,43.55
